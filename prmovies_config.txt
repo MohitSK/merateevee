@@ -2,6 +2,7 @@ https://prmovies.style
 /|Latest Updates
 /genre/dual-audio/|Dual Audio
 /genre/top-rated/|Top Rated
+/genre/animation/|Animation
 /genre/web-series/|Web Series
 /director/netflix/|Netflix
 /director/amazon-prime/|Amazon Prime
