@@ -8,7 +8,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "myMovies Hindi extension",
+        "description": "Under development myMovies Hindi extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -25,7 +25,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development myVegamovies Hindi Cloudstream extension",
+        "description": "myVegamovies Hindi Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -42,7 +42,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development myRogmovies Hindi Cloudstream extension",
+        "description": "myRogmovies Hindi Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -59,7 +59,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development myPrmovies Hindi Cloudstream extension",
+        "description": "myPrmovies Hindi Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -127,7 +127,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development It provides links from various Provider Cloudstream extension",
+        "description": "It provides links from various Provider Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
