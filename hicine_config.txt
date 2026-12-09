@@ -1,0 +1,20 @@
+# --- DOMAINS (comma-separated, checked in order) ---
+DOMAINS=https://hicine.biz,https://hicine.lol
+
+# --- API PATH PREFIX (change if /hapi/ changes to /api/v2/ etc.) ---
+API_PREFIX=/hapi
+
+# --- SERVER & HOST PRIORITY (comma-separated) ---
+OPTION_ORDER=pixel,fsl2,fsl,server1,ten,gdirect
+HOST_ORDER=vcloud,gdirect,vdrive
+BLOCKED_HOSTS=transferit,buzzheavier,vikingfile
+
+# --- RATE LIMITING FOR /hapi/go (in milliseconds) ---
+GO_GAP_START=550
+GO_GAP_MIN=450
+GO_GAP_MAX=2400
+DEAD_STREAK_LIMIT=8
+RESOLVE_BUDGET_MS=50000
+
+# --- DEBUGGING ---
+DEBUG_MODE=false
