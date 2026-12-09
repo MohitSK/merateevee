@@ -93,7 +93,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development It provides links from various Provider Cloudstream extension",
+        "description": "Under development It provides links from various Provider - Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -110,7 +110,7 @@
         "authors": [
             "Mohit"
         ],
-        "description": "Under development It provides links from various Provider Cloudstream extension",
+        "description": "Under development It provides links from various Provider - Cloudstream extension",
         "language": "hi",
         "tvTypes": [
             "Movie",
@@ -127,7 +127,24 @@
         "authors": [
             "Mohit"
         ],
-        "description": "It provides links from various Provider Cloudstream extension",
+        "description": "It provides links from various Provider - Cloudstream extension",
+        "language": "hi",
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "apiVersion": 1
+    },
+    {
+        "url": "https://raw.githubusercontent.com/MohitSK/merateevee/main/HiCine.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "MyHiCine",
+        "internalName": "MyHiCineProvider",
+        "authors": [
+            "Mohit"
+        ],
+        "description": "Under development. It provides links from Hicine Provider",
         "language": "hi",
         "tvTypes": [
             "Movie",
