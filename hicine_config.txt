@@ -1,8 +1,14 @@
 # --- DOMAINS (comma-separated, checked in order) ---
-DOMAINS=https://hicine.biz,https://hicine.lol
+DOMAINS=https://hicine.help,https://hicine.biz,https://hicine.lol
 
 # --- API PATH PREFIX (change if /hapi/ changes to /api/v2/ etc.) ---
 API_PREFIX=/hapi
+
+# --- CATEGORIES (Format: Display Name|data; Display Name|data) ---
+# browse:         -> /hapi/browse?page=1, 2, 3... (continuous "Load more")
+# browse:type=... -> /hapi/browse?type=...&page=1, 2, 3... (continuous "Load more")
+# row:...         -> Single-page row from /hapi/home
+CATEGORIES=Latest Additions|browse:;Movies|browse:type=movie;Series|browse:type=series;Anime|browse:type=anime;Latest in Hollywood|row:Latest in Hollywood;Latest in Bollywood|row:Latest in Bollywood;Netflix|row:Netflix;Prime Video|row:Prime Video;JioHotstar|row:JioHotstar;K-Drama|row:K-Drama
 
 # --- SERVER & HOST PRIORITY (comma-separated) ---
 OPTION_ORDER=pixel,fsl2,fsl,server1,ten,gdirect
