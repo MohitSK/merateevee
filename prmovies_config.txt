@@ -6,6 +6,7 @@ https://prmovies.institute
 /genre/web-series/|Web Series
 /director/netflix/|Netflix
 /director/amazon-prime/|Amazon Prime
+/director/hotstar/|Hotstar-Jiostar
 /director/zee5/|Zee5
 /genre/horror/|Horror
 /genre/mystery/|Mystery
@@ -14,7 +15,7 @@ https://prmovies.institute
 /genre/action/|Action
 /genre/fantasy/|Fantasy
 /genre/comedy/|Comedy
-
+/genre/war/|War
 /genre/bollywood/|Bollywood
 /genre/erotic-movies/|Erotic Movies|nsfw
 /genre/tv-shows/|Hot Series|nsfw
