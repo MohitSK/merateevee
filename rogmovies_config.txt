@@ -1,5 +1,5 @@
-https://rogmovies.beauty        
-/|Latest Updates                   
+https://rogmovies.boats
+/|Latest Updates
 /web-series/netflix/|Netflix
 /web-series/amazon-prime-video/|Amazon Prime
 /web-series/amazon-prime-video/minitv/|miniTV
@@ -22,5 +22,5 @@ https://rogmovies.beauty
 /movies-by-genres/sci-fi|Sci-Fi
 #/movies-by-genres/sport|Sport
 /movies-by-genres/thriller|Thriller
-/movies-by-genres/war|War           
+/movies-by-genres/war|War
 # lines starting with # are ignored
